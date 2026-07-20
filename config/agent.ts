@@ -7,7 +7,7 @@ export const agent = {
 
   title: "Soberthy",
 
-  applicationFee: 54,
+  applicationFee:1,
 
   logoInitials: "AS",
 };
